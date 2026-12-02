@@ -1,0 +1,19 @@
+{
+  "id": "ombra",
+  "nome": "OMBRA",
+  "versione": "1.4.12",
+  "tag": "v1.4.12",
+  "categoria": "Anonimato",
+  "sottotitolo": "Tor e cascata VPN → Tor",
+  "a_cosa_serve": "Avvia Tor con un clic, da solo o dentro la tua VPN, e ti mostra cosa passa davvero da Tor.",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/OMBRA",
+  "gruppo": "software",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": false,
+  "deb": "https://github.com/Redpenguin67/OMBRA/releases/download/v1.4.12/rp-ombra_1.4.12_all.deb",
+  "setup": "",
+  "nome_significato": "Per muoversi in rete senza lasciare la propria sagoma: si viaggia nell'ombra di Tor."
+}

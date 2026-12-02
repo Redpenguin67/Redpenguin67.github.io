@@ -1,0 +1,114 @@
+/*
+VOICE   la voce di Reddy: diretta, calda, da officina; la vetrina è un poster notturno come i banner
+IDEA    un banco da lavoro di notte: ogni programma è un attrezzo con la sua targhetta
+PICTURE il banner della raccolta, a tutta larghezza, poi le schede con il logo grande
+COLOUR  blu notte #0a1424 dominante, superfici #111f36, rosso Red-Penguin #e0352b, ciano dei circuiti #2fd3e6
+TYPE    Montserrat 800 per titoli e nomi (come i banner), Inter per il testo
+LAYOUT  barra in alto, banner, intro, schede in griglia, sezioni a fasce, piè di pagina
+*/
+:root{color-scheme:dark;--bg:#0a1424;--sup:#111f36;--sup2:#16294a;--riga:#24395e;--ink:#e8eef8;--fioco:#a6b4cc;
+  --rosso:#e0352b;--rosso2:#ff5a4e;--ciano:#2fd3e6;--giallo:#f4c542}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ciano)}
+h1,h2,h3,.nome{font-family:Montserrat,Inter,sans-serif;font-weight:800;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(26px,3.2vw,36px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:8px}
+p{margin:0 0 14px}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.dentro{max-width:1180px;margin:0 auto}
+.testo{max-width:760px}
+code{background:#0d1a2e;border:1px solid var(--riga);border-radius:6px;padding:1px 6px;font-size:.92em;overflow-wrap:anywhere}
+pre{background:#07101d;border:1px solid var(--riga);border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:15px}
+
+/* barra */
+.barra{position:sticky;top:0;z-index:5;background:rgba(10,20,36,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--riga)}
+.barra .dentro{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.marchio{display:flex;align-items:center;gap:10px;font-family:Montserrat,sans-serif;font-weight:800;font-size:20px;color:var(--ink);text-decoration:none;margin-right:auto}
+.marchio img{width:52px;height:52px;display:block;padding:3px;border-radius:50%;background:radial-gradient(circle at 50% 55%,rgba(232,238,248,.92) 0 52%,rgba(47,211,230,.35) 53% 60%,transparent 62%);transition:transform .2s}
+.marchio:hover img{transform:rotate(-6deg) scale(1.06)}
+.marchio b{color:var(--rosso2)}
+.barra nav{display:flex;gap:4px;flex-wrap:wrap}
+.barra nav a{color:var(--fioco);text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+.barra nav a:hover,.barra nav a:focus-visible{color:var(--ink);background:var(--sup)}
+.barra nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -3px 0 var(--rosso)}
+
+/* banner */
+.banner{background:#050b16}
+.banner img{display:block;width:100%;max-width:1600px;margin:0 auto;height:auto}
+.intro{text-align:center}
+.intro p{font-size:clamp(17px,1.6vw,20px);max-width:820px;margin:0 auto 22px;color:var(--ink)}
+.pulsanti{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;font-weight:700;
+  text-decoration:none;font-size:15px;border:1px solid var(--riga);color:var(--ink);background:var(--sup)}
+.btn.pieno{background:var(--rosso);border-color:var(--rosso);color:#fff}
+.btn:hover,.btn:focus-visible{filter:brightness(1.12);outline:2px solid var(--ciano);outline-offset:2px}
+.targhette{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.targhetta{font-size:13px;color:var(--fioco);border:1px solid var(--riga);border-radius:999px;padding:4px 12px}
+
+/* schede dei programmi */
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px}
+.scheda{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;background:linear-gradient(160deg,var(--sup2),var(--sup));
+  border:1px solid var(--riga);border-radius:16px;padding:20px;position:relative;transition:transform .2s,border-color .2s}
+.scheda:hover{border-color:#3a5b8f;transform:translateY(-2px)}
+.scheda img{width:112px;height:112px;border-radius:14px;display:block}
+.nome{font-size:24px;color:#fff}
+.nome a{color:inherit;text-decoration:none}
+.nome a:hover{color:var(--ciano)}
+.sotto{font-weight:700;color:var(--ciano);margin:4px 0 8px;font-size:15px}
+.sotto.acr{color:var(--ink);font-weight:600}
+.ini{color:var(--rosso2);font-weight:800;font-size:1.08em}
+.perche{font-size:14.5px;color:var(--fioco);font-style:italic;margin:-2px 0 10px;padding-left:10px;border-left:2px solid var(--rosso)}
+.perche.acr{font-style:normal;color:var(--ink)}
+.perche span{font-style:normal;font-weight:700;color:var(--ciano);margin-right:4px}
+.descr{color:var(--ink);font-size:15.5px;margin-bottom:10px}
+.avviso{font-size:14px;color:var(--giallo);margin-bottom:10px}
+.dati{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.dati span{font-size:13px;color:var(--fioco);background:#0d1a2e;border:1px solid var(--riga);border-radius:6px;padding:2px 8px;white-space:nowrap}
+.azioni{display:flex;gap:8px;flex-wrap:wrap}
+.azioni .btn{min-height:40px;padding:8px 14px;font-size:14px}
+
+/* sezioni */
+.fascia{background:#0d1a2e;border-block:1px solid var(--riga)}
+.due{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 48px}
+.nota{border-left:4px solid var(--ciano);background:var(--sup);border-radius:8px;padding:14px 16px;margin:16px 0}
+.nota.importante{border-color:#8b5cf6}.nota.attenzione{border-color:var(--rosso)}.nota.consiglio{border-color:#22c55e}
+.nota b:first-child{display:block;margin-bottom:4px}
+.nota ul{margin:6px 0 0;padding-left:20px}
+
+/* flusso della suite */
+.flusso{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px;position:relative;margin-top:8px}
+.passo{background:var(--sup);border:1px solid var(--riga);border-radius:14px;padding:16px;text-align:center;position:relative}
+.passo b{display:block;font-family:Montserrat,sans-serif;font-size:18px;color:#fff;margin-bottom:4px}
+.passo span{font-size:14px;color:var(--fioco)}
+.passo:not(:last-child)::after{content:"";position:absolute;right:-30px;top:50%;width:26px;height:2px;background:var(--rosso)}
+.passo:not(:last-child)::before{content:"";position:absolute;right:-31px;top:calc(50% - 5px);border:6px solid transparent;border-left-color:var(--rosso);border-right:0}
+.chiavi{margin:26px auto 0;max-width:360px;border:1px dashed var(--ciano);border-radius:14px;padding:14px;text-align:center}
+.chiavi b{font-family:Montserrat,sans-serif;color:#fff}
+.comune{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.comune div{background:var(--sup);border:1px solid var(--riga);border-radius:12px;padding:14px 16px;font-size:15px}
+
+/* la suite in breve, nella home */
+.suite-breve{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:center}
+.minis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.mini{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;text-decoration:none;color:var(--ink);
+  background:var(--sup);border:1px solid var(--riga);border-radius:14px;padding:14px 8px}
+.mini:hover,.mini:focus-visible{border-color:var(--ciano)}
+.mini img{width:72px;height:72px;border-radius:50%}
+.mini b{font-family:Montserrat,sans-serif;font-size:16px}
+.mini span{font-size:13px;color:var(--fioco)}
+@media(max-width:820px){.suite-breve{grid-template-columns:minmax(0,1fr)}.minis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* piè */
+.pie{text-align:center;color:var(--fioco);font-size:15px}
+.pie p{margin:6px 0}
+.pie small{display:block;margin-top:14px;font-size:13px}
+
+@media(max-width:820px){.flusso{grid-template-columns:minmax(0,1fr);gap:26px}
+  .passo:not(:last-child)::after{right:50%;top:auto;bottom:-24px;width:2px;height:20px}
+  .passo:not(:last-child)::before{right:calc(50% - 5px);top:auto;bottom:-27px;border:6px solid transparent;border-top-color:var(--rosso);border-bottom:0}}
+@media(max-width:600px){.scheda{grid-template-columns:72px minmax(0,1fr);gap:14px;padding:16px}.scheda img{width:72px;height:72px}
+  .nome{font-size:21px}.barra .dentro{gap:2px}.barra nav{flex-wrap:nowrap;overflow-x:auto;width:100%}.barra nav a{flex:none;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.scheda,.marchio img{transition:none}.scheda:hover,.marchio:hover img{transform:none}}

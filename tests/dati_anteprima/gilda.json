@@ -1,0 +1,19 @@
+{
+  "id": "gilda",
+  "nome": "GILDA",
+  "versione": "4.1.0",
+  "tag": "v4.1.0",
+  "categoria": "Salute",
+  "sottotitolo": "Diario del diabete e analisi dei pasti",
+  "a_cosa_serve": "Guarda la foto del pasto, o ne legge la descrizione, con l'intelligenza artificiale: stima i carboidrati e propone la dose di insulina rapida dal tuo piano terapeutico. Tiene il diario e prepara il report per il diabetologo.",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/GILDA",
+  "gruppo": "software",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/GILDA/releases/download/v4.1.0/rp-gilda_4.1.0_all.deb",
+  "setup": "https://github.com/Redpenguin67/GILDA/releases/download/v4.1.0/GILDA-4.1.0-setup.exe",
+  "nome_significato": "Gestione Integrata dei Livelli glicemici, del Dosaggio insulinico e di supporto all'Alimentazione"
+}

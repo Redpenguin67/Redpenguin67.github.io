@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Penguin Software</title><meta name="description" content="Programmi Red-Penguin per Linux (e alcuni per Windows): gratuiti, licenza MIT.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet"><link rel="icon" type="image/png" href="assets/favicon.png"><link rel="stylesheet" href="style.css"></head><body>
+<header class="barra"><div class="dentro"><a class="marchio" href="index.html"><img src="assets/red_penguin.png" alt="" width="48" height="48"><span><b>Red</b> Penguin</span></a><nav aria-label="Sezioni"><a href="index.html" aria-current="page">Red Penguin Software</a><a href="suite.html">OSINT Suite</a><a href="https://www.lupiebriganti.it/">Blog</a><a href="https://github.com/Redpenguin67">GitHub</a></nav></div></header>
+<div class="banner"><img src="assets/banner_software.jpg" alt="Red Penguin Software: il software al servizio di chi lo usa. Non il contrario." width="1600" height="680"></div>
+<section class="band intro"><div class="dentro">
+<p>Strumenti open source per Linux nati dall'esperienza di tutti i giorni. Leggeri, chiari e rispettosi del tuo tempo: perché la tecnologia deve aiutarti a lavorare meglio, senza mai mettersi di traverso.</p>
+<div class="pulsanti"><a class="btn pieno" href="#programmi">Vedi i programmi</a><a class="btn" href="#installazione">Come si installano</a></div>
+<div class="targhette"><span class="targhetta">Linux: Debian · LMDE · Kali</span><span class="targhetta">Italiano</span><span class="targhetta">Licenza MIT</span><span class="targhetta">{{CONTEGGIO}}</span></div>
+</div></section><section class="band" id="programmi"><div class="dentro">
+<h2>🧰 Cosa c'è in Red Penguin Software</h2><p class="testo">Programmi per Linux, e alcuni anche per Windows, su reti, anonimato, password, salute e sviluppo, ognuno con la sua pagina e la sua Release. Gli strumenti OSINT e di sicurezza stanno invece nella <a href="suite.html">Red Penguin OSINT Suite</a>. La raccolta cresce: ogni programma nuovo è una scheda in più.</p>
+<div class="griglia">{{SCHEDE}}</div>{{TRASLOCO}}</div></section><section class="band fascia" id="suite"><div class="dentro suite-breve">
+<div><h2>🛡️ Red Penguin OSINT Suite</h2>
+<p>Strumenti OSINT e di sicurezza per e-mail, reti e server, con lo stesso tema e rapporti pronti per chi decide.</p>
+<a class="btn pieno" href="suite.html">Apri la pagina della suite →</a></div>
+<div class="minis">{{MINIS}}</div></div></section><section class="band"><div class="dentro due">
+<div class="testo"><h2>🐧 Chi è Red Penguin</h2>
+<p>Sono Antonio Mazzeo, per tutti <b>Reddy</b>, un tecnico informatico lucano.</p>
+<p>La passione per l'informatica è nata nei primi anni '80, come per tanti della mia generazione: prima i videogiochi in sala giochi, poi lo ZX81, il VIC-20, l'MSX, il primo PC IBM, e così via, un'evoluzione dopo l'altra, finché non mi sono innamorato di <b>Linux</b> e del <b>software libero</b>. Lungo la strada è arrivata anche la passione per la <b>sicurezza informatica</b> e l'<b>ethical hacking</b>: capire come si attacca un sistema per saperlo difendere.</p></div>
+<div class="testo"><p style="margin-top:clamp(0px,4vw,54px)">Non sopporto le costrizioni, di nessun tipo: né nella vita né nell'informatica. Per me Linux è come la vita: non ha prezzo, perché è gratuito; è libero, senza catene; e trova il suo senso più profondo nella condivisione con gli altri.</p>
+<p>Per questo i miei programmi sono gratuiti e con licenza MIT: usali, studiali, cambiali. Il resto lo racconto sul blog <a href="https://www.lupiebriganti.it/">Terra di Lupi e Briganti</a>, dove i byte incontrano il becco.</p></div>
+</div></section><section class="band fascia" id="installazione"><div class="dentro due">
+<div><h2>🚀 Installazione</h2>
+<p>1. Apri la pagina del programma, o usa il pulsante «Scarica il .deb» della sua scheda.</p>
+<p>2. Apri un terminale nella cartella dove l'hai scaricato e installa:</p>
+<pre><code>sudo apt install ./&lt;nome del pacchetto&gt;.deb</code></pre>
+<p>3. Alcuni programmi hanno passi in più (uno script, un altro programma da installare insieme): sono scritti nella loro pagina.</p>
+<p>Dopo l'installazione i programmi sono nel menu principale, categoria <b>Red Penguin Software</b>. Ogni pacchetto si installa sopra la versione precedente: i parametri restano. I documenti sono anche in <code>/usr/share/doc/&lt;nome del pacchetto&gt;/</code>.</p></div>
+<div><h2>🪟 Windows</h2>
+<p>I programmi che hanno un <code>setup.exe</code> lo indicano nella scheda (Linux · Windows); gli altri sono <b>solo per Linux</b>. Nella pagina del programma trovi il setup, la sua impronta SHA-256 e il referto di VirusTotal.</p>
+<div class="nota importante"><b>Avviso dell'antivirus</b>Su Windows alcuni motori antivirus possono segnalare come sospetti i <code>setup.exe</code> o i programmi installati. Sono <b>falsi positivi</b>: una reazione frequente ai programmi Python trasformati in eseguibile e <b>non firmati digitalmente</b>. A segnalare è una minoranza di motori, quasi tutti euristici o basati su machine learning. Puoi verificarlo tu stesso confrontando l'impronta <b>SHA-256</b> del file scaricato con quella della pagina del programma.</div></div>
+</div></section><section class="band"><div class="dentro testo">
+<h2>⚖️ Uso lecito</h2><div class="nota attenzione"><b>Uso lecito</b>Usa questi programmi solo su sistemi, reti e dati di cui sei responsabile o per cui hai un'autorizzazione scritta. L'autore declina ogni responsabilità per un uso non corretto o illegale del software. Ogni programma ha nella sua pagina le avvertenze che lo riguardano.</div></div></section>
+<footer class="band fascia pie"><div class="dentro">
+<p><b>Anche:</b> <a href="suite.html">Red Penguin OSINT Suite</a>: IGLOO, LINCE, FALCO e VARCO per mail, file, reti e server · <a href="https://github.com/Redpenguin67">github.com/Redpenguin67</a></p>
+<p><b>Blog:</b> <a href="https://www.lupiebriganti.it/">Terra di Lupi e Briganti</a></p>
+<p><b>Licenza:</b> programmi MIT · loghi e grafica: tutti i diritti riservati</p>
+<p><b>Contatti:</b> <a href="mailto:IamRedPenguin@proton.me">IamRedPenguin@proton.me</a></p>
+<small>Powered by Red-Penguin 🐧 · pagina generata dai repository dei programmi</small>
+</div></footer>
+</body></html>

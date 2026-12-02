@@ -1,0 +1,18 @@
+{
+  "id": "varco",
+  "nome": "VARCO",
+  "versione": "1.0.8",
+  "tag": "v1.0.8",
+  "categoria": "Server e reti",
+  "sottotitolo": "Verifica Attiva, Ricognizione e Classificazione Obiettivi",
+  "a_cosa_serve": "Quali servizi sono davvero raggiungibili sui server?",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/VARCO",
+  "gruppo": "suite",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/VARCO/releases/download/v1.0.8/rp-varco_1.0.8_all.deb",
+  "setup": "https://github.com/Redpenguin67/VARCO/releases/download/v1.0.8/VARCO-1.0.8-setup.exe"
+}

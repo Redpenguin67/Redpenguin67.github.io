@@ -1,0 +1,19 @@
+{
+  "id": "igloo",
+  "nome": "IGLOO",
+  "versione": "1.3.1",
+  "tag": "v1.3.1",
+  "categoria": "Chiavi API",
+  "sottotitolo": "Il custode delle chiavi della suite",
+  "a_cosa_serve": "Custodisce in un unico posto le chiavi API di AI e servizi per tutta la suite, e le prova con un clic.",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/IGLOO",
+  "gruppo": "suite",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/IGLOO/releases/download/v1.3.1/rp-igloo_1.3.1_all.deb",
+  "setup": "https://github.com/Redpenguin67/IGLOO/releases/download/v1.3.1/IGLOO-1.3.1-setup.exe",
+  "nome_significato": "Un rifugio di ghiaccio che custodisce i segreti: dentro, le chiavi API restano al sicuro."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "transmute",
+  "nome": "Transmute",
+  "versione": "1.3.6",
+  "tag": "v1.3.6",
+  "categoria": "Sviluppo",
+  "sottotitolo": "Dai programmi Python al setup.exe per Windows",
+  "a_cosa_serve": "Da un `.deb`, da una cartella di sorgenti o da un repository GitHub pubblico prepara il `setup.exe` per Windows, lavorando da Linux.",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/TRANSMUTE",
+  "gruppo": "software",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": false,
+  "deb": "https://github.com/Redpenguin67/TRANSMUTE/releases/download/v1.3.6/rp-transmute_1.3.6_all.deb",
+  "setup": "",
+  "nome_significato": "Trasmutare, come facevano gli alchimisti: un programma per Linux diventa un setup per Windows."
+}

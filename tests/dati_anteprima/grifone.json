@@ -1,0 +1,20 @@
+{
+  "id": "grifone",
+  "nome": "GRIFONE",
+  "versione": "1.7.0",
+  "tag": "v1.7.0",
+  "categoria": "Reti e sicurezza",
+  "sottotitolo": "Interfaccia Unificata di Attacco e Analisi",
+  "a_cosa_serve": "Un cruscotto a finestre con terminali e pannelli grafici, tutti puntati sullo stesso bersaglio.",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/GRIFONE",
+  "gruppo": "software",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": false,
+  "deb": "https://github.com/Redpenguin67/GRIFONE/releases/download/v1.7.0/rp-grifone_1.7.0_all.deb",
+  "setup": "",
+  "nome_significato": "Il grifone, metà aquila e metà leone: occhio dall'alto e artigli sul bersaglio.",
+  "avviso": "Richiede ARIANNA: senza ARIANNA installata GRIFONE non funziona correttamente."
+}

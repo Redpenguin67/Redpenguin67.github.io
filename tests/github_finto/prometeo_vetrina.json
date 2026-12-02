@@ -1,0 +1,53 @@
+{
+  "id": "prometeo",
+  "nome": "PROMETEO",
+  "versione": "2.0.3",
+  "tag": "v2.0.3",
+  "pacchetto": "rp-prometeo",
+  "comando": "rp-prometeo",
+  "categoria": "Sviluppo",
+  "sottotitolo": "Pubblicazione dei programmi su GitHub",
+  "frase": "Il collega digitale che ti evita il lavoro noioso",
+  "a_cosa_serve": "Il collega digitale che ti evita il lavoro noioso: prende i programmi già pronti e provati (pacchetto .deb, setup per Windows, sorgenti, PDF, scheda e handoff), controlla che tutto sia coerente e li pubblica su GitHub, ognuno nel suo repository, con la Release, la pagina del programma e le impronte SHA-256 verificate.",
+  "punti": [
+    "📦 **Una o più consegne insieme:** trascini i file e PROMETEO li divide da solo, un programma per ogni pacchetto .deb",
+    "🗂️ **Un repository per programma:** ARIANNA in Redpenguin67/ARIANNA, LINCE in Redpenguin67/LINCE; un solo token vale per tutti",
+    "🔎 **Controlli prima di tutto:** stessa versione in pacchetto, setup, sorgenti, PDF e handoff, nomi dei file, versione già online, repository e permessi del token; se qualcosa non va, il motivo è scritto accanto al pulsante",
+    "📝 **Una pagina vera per ogni programma:** il README del repository con logo, significato del nome, pulsante «Scarica», a cosa serve, che cosa fa, lavora con, link diretti a ogni file, installazione, Windows con VirusTotal e impronte; si vede in anteprima prima di pubblicare",
+    "🆕 **Release chiare:** titolo, file e le novità della versione; resta online anche la versione di prima, per tornare indietro",
+    "🖼️ **Logo e dati sempre in ordine:** il logo lo aggiunge o lo aggiorna da solo; i dati che la consegna non ripete li ritrova dalla versione di prima",
+    "🌐 **Vetrina:** scrive i dati che la vetrina su GitHub Pages legge, e può avvisarla di rifarsi",
+    "🛡️ **Pubblicazione sicura:** la versione nuova si prepara in bozza con gli allegati ricontrollati, poi il controllo finale; se qualcosa va storto prima, o premi Stop, online resta tutto com'era",
+    "⇄ **Sostituzione di un file:** un file pubblicato per errore si cambia da solo, con lo stesso nome e l'impronta aggiornata nella pagina",
+    "↩️ **Torna alla precedente:** dal Registro una pubblicazione si annulla e la versione di prima, con la sua pagina, torna l'ultima",
+    "🧪 **Modalità prova:** tutto su un repository separato, con una banda rossa che lo ricorda finché resta attiva"
+  ],
+  "scheda_extra": [
+    "## Cosa serve\n\nDebian, LMDE, Kali e derivate, con Python 3 e PyQt6. Un token GitHub *fine-grained* per tutti i repository con il solo permesso «Contents» in scrittura, meglio se custodito in IGLOO: PROMETEO lo legge da lì e non ne fa copie."
+  ],
+  "installazione": [
+    "sudo apt install ./{deb}"
+  ],
+  "collegamenti": [],
+  "categoria_menu": "Red Penguin Software",
+  "file": [
+    {
+      "nome": "rp-prometeo_2.0.3_all.deb",
+      "sha256": "471fbe7efc048aa0b8fd543efcbbbdffc4f70f44f9ad03abc7038694395dc18e"
+    },
+    {
+      "nome": "rp-prometeo-v2.0.3-sorgenti.zip",
+      "sha256": "31eef53f68e13c9a0b022591d9f4a083069d94bafc38e637f57310d79d8d2319"
+    }
+  ],
+  "pdf": [],
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/PROMETEO",
+  "gruppo": "software",
+  "aggiornato": "2026-12-02",
+  "linux": true,
+  "windows": false,
+  "deb": "https://github.com/Redpenguin67/PROMETEO/releases/download/v2.0.3/rp-prometeo_2.0.3_all.deb",
+  "setup": ""
+}

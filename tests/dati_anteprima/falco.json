@@ -1,0 +1,18 @@
+{
+  "id": "falco",
+  "nome": "FALCO",
+  "versione": "1.7.5",
+  "tag": "v1.7.5",
+  "categoria": "Caselle e domini",
+  "sottotitolo": "Forensic Analysis & Live Collection of OSINT",
+  "a_cosa_serve": "Quanto sono esposte le caselle e il dominio dell'azienda?",
+  "logo": "assets/logo.png",
+  "prometeo": 2,
+  "repository": "Redpenguin67/FALCO",
+  "gruppo": "suite",
+  "aggiornato": "2026-12-01",
+  "linux": true,
+  "windows": true,
+  "deb": "https://github.com/Redpenguin67/FALCO/releases/download/v1.7.5/rp-falco_1.7.5-1_all.deb",
+  "setup": "https://github.com/Redpenguin67/FALCO/releases/download/v1.7.5/FALCO-1.7.5-setup.exe"
+}
