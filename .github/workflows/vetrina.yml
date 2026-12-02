@@ -1,1 +1,62 @@
+# ============================================================
+#  Vetrina Red-Penguin · costruzione e pubblicazione su GitHub Pages
+#  Legge i vetrina.json dei repository di Redpenguin67, rifà
+#  index.html (Red Penguin Software) e suite.html (OSINT Suite)
+#  e li pubblica su https://redpenguin67.github.io/
+#  Parte:
+#    - quando PROMETEO avvisa (repository_dispatch, evento «prometeo»)
+#    - a mano: Actions → Vetrina → Run workflow
+#    - una volta al giorno
+#    - quando cambia qualcosa in questo repository
+# ============================================================
+name: Vetrina
+
+on:
+  repository_dispatch:
+    types: [prometeo]
+  workflow_dispatch:
+  schedule:
+    - cron: "37 3 * * *"        # ogni giorno alle 03:37 UTC
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  costruisci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prende i file della vetrina
+        uses: actions/checkout@v6
+
+      - name: Prove del generatore
+        run: python3 -I tests/prova_vetrina.py
+
+      - name: Legge i programmi e genera il sito
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 -I strumenti/genera_vetrina.py --github Redpenguin67 _site
+
+      - name: Prepara il sito per Pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  pubblica:
+    needs: costruisci
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - name: Pubblica su GitHub Pages
+        id: pagina
+        uses: actions/deploy-pages@v4
 
