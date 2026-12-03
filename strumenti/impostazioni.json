@@ -2,7 +2,7 @@
   "_nota": "Impostazioni della vetrina. «escludi»: repository da non leggere. «trasloco»: finché è attivo, sotto le schede c'è la riga che rimanda alle raccolte di prima (a trasloco finito: \"attivo\": false).",
   "escludi": ["prometeo-prova", "prometeo-prove", "RP-Software", "RP-Suite"],
   "trasloco": {
-    "attivo": true,
+    "attivo": false,
     "software": "https://github.com/Redpenguin67/RP-Software",
     "suite": "https://github.com/Redpenguin67/RP-Suite"
   }
