@@ -106,8 +106,8 @@ class GitHubFinto(unittest.TestCase):
         self.assertIn("vetrina.json non valido", self.uscita)           # ROTTO
 
     def test_trasloco_e_miniature(self):
-        self.assertIn("Trasloco in corso", self.sw)
-        self.assertIn('href="https://github.com/Redpenguin67/RP-Software"', self.sw)
+        self.assertNotIn("Trasloco in corso", self.sw)
+        self.assertNotIn('href="https://github.com/Redpenguin67/RP-Software"', self.sw)
         self.assertIn('<a class="mini" href="suite.html#cattivo">', self.sw)
 
 
